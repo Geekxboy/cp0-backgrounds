@@ -1,0 +1,31 @@
+name: Generate backgrounds.json
+
+on:
+  push:
+    paths:
+      - 'images/**'
+      - 'generate-backgrounds.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: node generate-backgrounds.js
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add backgrounds.json
+          git diff --staged --quiet || git commit -m "Update backgrounds.json [skip ci]"
+          git push
