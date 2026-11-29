@@ -1,39 +1,243 @@
 [
 	{
-		"id": "401646695344",
-		"title": "Black Waves",
+		"id": "1045391266924",
+		"title": "Abstract 01",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/black_waves.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_01.png"
 	},
 	{
-		"id": "138183982344",
-		"title": "Blue Yellow Geometric",
+		"id": "1089383720674",
+		"title": "Abstract 02",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/blue_yellow_geometric.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_02.png"
 	},
 	{
-		"id": "49120945361",
-		"title": "Curved Gradient Waves",
+		"id": "904916243105",
+		"title": "Abstract 03",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/curved_gradient_waves.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_03.png"
 	},
 	{
-		"id": "1061412338489",
-		"title": "Overlapping Blue Geometric Shapes",
+		"id": "336430390407",
+		"title": "Abstract 04",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/overlapping_blue_geometric_shapes.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_04.png"
 	},
 	{
-		"id": "1096578020538",
-		"title": "Pastel Geometric Shapes",
+		"id": "127023388433",
+		"title": "Abstract 05",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/pastel_geometric_shapes.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_05.png"
 	},
 	{
-		"id": "775177336319",
-		"title": "Teal Yellow Geometric",
+		"id": "312876825662",
+		"title": "Abstract 06",
 		"category": "Abstract",
-		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/teal_yellow_geometric.jpg"
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_06.png"
+	},
+	{
+		"id": "562247021821",
+		"title": "Abstract 07",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_07.png"
+	},
+	{
+		"id": "484273034420",
+		"title": "Abstract 08",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_08.png"
+	},
+	{
+		"id": "329375414146",
+		"title": "Abstract 09",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_09.png"
+	},
+	{
+		"id": "27030697006",
+		"title": "Abstract 10",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_10.png"
+	},
+	{
+		"id": "344709193915",
+		"title": "Abstract 11",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_11.png"
+	},
+	{
+		"id": "173341272207",
+		"title": "Abstract 12",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_12.png"
+	},
+	{
+		"id": "15340820279",
+		"title": "Abstract 13",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_13.png"
+	},
+	{
+		"id": "369320304742",
+		"title": "Abstract 14",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_14.png"
+	},
+	{
+		"id": "925194073995",
+		"title": "Abstract 15",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_15.png"
+	},
+	{
+		"id": "447615431580",
+		"title": "Abstract 16",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_16.png"
+	},
+	{
+		"id": "469993486649",
+		"title": "Abstract 17",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_17.png"
+	},
+	{
+		"id": "708642412526",
+		"title": "Abstract 18",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_18.png"
+	},
+	{
+		"id": "17504316932",
+		"title": "Abstract 19",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_19.png"
+	},
+	{
+		"id": "266450839900",
+		"title": "Abstract 20",
+		"category": "Abstract",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/abstract/abstract_20.png"
+	},
+	{
+		"id": "791970355396",
+		"title": "Gradient 01",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_01.png"
+	},
+	{
+		"id": "1009621389173",
+		"title": "Gradient 02",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_02.png"
+	},
+	{
+		"id": "992497620679",
+		"title": "Gradient 03",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_03.png"
+	},
+	{
+		"id": "928190974819",
+		"title": "Gradient 04",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_04.png"
+	},
+	{
+		"id": "345210685690",
+		"title": "Gradient 05",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_05.png"
+	},
+	{
+		"id": "444438366018",
+		"title": "Gradient 06",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_06.png"
+	},
+	{
+		"id": "68510429899",
+		"title": "Gradient 07",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_07.png"
+	},
+	{
+		"id": "770461272304",
+		"title": "Gradient 08",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_08.png"
+	},
+	{
+		"id": "1042656019459",
+		"title": "Gradient 09",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_09.png"
+	},
+	{
+		"id": "106521359435",
+		"title": "Gradient 10",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_10.png"
+	},
+	{
+		"id": "160770217034",
+		"title": "Gradient 11",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_11.png"
+	},
+	{
+		"id": "357533687106",
+		"title": "Gradient 12",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_12.png"
+	},
+	{
+		"id": "723020014337",
+		"title": "Gradient 13",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_13.png"
+	},
+	{
+		"id": "1073060841350",
+		"title": "Gradient 14",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_14.png"
+	},
+	{
+		"id": "348799692031",
+		"title": "Gradient 15",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_15.png"
+	},
+	{
+		"id": "1030731051469",
+		"title": "Gradient 16",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_16.png"
+	},
+	{
+		"id": "545588748279",
+		"title": "Gradient 17",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_17.png"
+	},
+	{
+		"id": "874466628102",
+		"title": "Gradient 18",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_18.png"
+	},
+	{
+		"id": "387896419793",
+		"title": "Gradient 19",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_19.png"
+	},
+	{
+		"id": "267611603643",
+		"title": "Gradient 20",
+		"category": "Gradients",
+		"url": "https://geekxboy.github.io/cp0-backgrounds/images/gradients/gradient_20.png"
 	},
 	{
 		"id": "489008644950",
